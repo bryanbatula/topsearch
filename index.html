@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TopSearch Manpower Provider Corp.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon">
+          <span class="logo-top">TOP</span>
+          <span class="logo-arrow"><i class="fas fa-arrow-up"></i></span>
+          <span class="logo-search">SEARCH</span>
+        </div>
+        <div class="logo-sub">MANPOWER PROVIDER CORP.</div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#positions" class="nav-link">Job Positions</a></li>
+        <li><a href="#jobfair" class="nav-link">Job Fair</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#apply" class="nav-link btn-apply-nav">Apply Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-bolt"></i> URGENT HIRING
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-top">YOUR CAREER</span>
+        <span class="hero-title-bottom">STARTS HERE</span>
+      </h1>
+      <p class="hero-desc">
+        TopSearch Manpower Provider Corp. connects talented individuals with industry-leading companies across the Philippines. Discover your next opportunity today.
+      </p>
+      <div class="hero-buttons">
+        <a href="#positions" class="btn btn-primary">Browse Positions</a>
+        <a href="#apply" class="btn btn-outline">Apply Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Placements</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">7</span>
+          <span class="stat-label">Job Categories</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100+</span>
+          <span class="stat-label">Partner Companies</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card floating">
+        <i class="fas fa-briefcase"></i>
+        <span>20+ Open Roles</span>
+      </div>
+      <div class="hero-card floating delay-1">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Nationwide</span>
+      </div>
+      <div class="hero-card floating delay-2">
+        <i class="fas fa-clock"></i>
+        <span>Full-Time & Project-Based</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-bg"></div>
+          <div class="about-img-card">
+            <i class="fas fa-search"></i>
+            <h3>TopSearch</h3>
+            <p>Manpower Provider Corp.</p>
+          </div>
+          <div class="about-badge-float">
+            <i class="fas fa-award"></i> Trusted Since Day One
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-label">WHO WE ARE</div>
+          <h2 class="section-title">Bridging Talent &amp; Opportunity</h2>
+          <p>
+            TopSearch Manpower Provider Corp. is a leading staffing and recruitment firm dedicated to sourcing, selecting, and placing skilled professionals across multiple industries in the Philippines.
+          </p>
+          <p>
+            We specialize in connecting job seekers with reputable companies, offering positions in technical services, finance, administration, sales, logistics, and more.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feat-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <strong>Comprehensive Screening</strong>
+                <p>Thorough background checks and skills assessment</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feat-icon"><i class="fas fa-handshake"></i></div>
+              <div>
+                <strong>Employer Partnerships</strong>
+                <p>Strong ties with top-tier companies nationwide</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feat-icon"><i class="fas fa-user-tie"></i></div>
+              <div>
+                <strong>Career Guidance</strong>
+                <p>Support from application to placement</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JOB POSITIONS ===== -->
+  <section class="positions" id="positions">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">OPPORTUNITIES</div>
+        <h2 class="section-title">Job Hiring Positions</h2>
+        <p class="section-desc">Explore our available positions across different departments and find the role that fits your skills and ambitions.</p>
+      </div>
+
+      <div class="positions-filter">
+        <button class="filter-btn active" data-filter="all">All Positions</button>
+        <button class="filter-btn" data-filter="service">Service / Technical</button>
+        <button class="filter-btn" data-filter="finance">Accounting / Finance</button>
+        <button class="filter-btn" data-filter="admin">Administrative</button>
+        <button class="filter-btn" data-filter="sales">Sales / Marketing</button>
+        <button class="filter-btn" data-filter="credit">Credit / Loans</button>
+        <button class="filter-btn" data-filter="warehouse">Warehouse / Logistics</button>
+        <button class="filter-btn" data-filter="support">General Support</button>
+      </div>
+
+      <div class="positions-grid" id="positionsGrid">
+
+        <!-- Category 1: Service / Technical -->
+        <div class="pos-card" data-category="service">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-tools"></i></div>
+            <div class="pos-category-tag">Service / Technical</div>
+          </div>
+          <h3>Service Assistant</h3>
+          <p>Provide support in technical service operations and assist advisors in day-to-day activities.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="service">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-headset"></i></div>
+            <div class="pos-category-tag">Service / Technical</div>
+          </div>
+          <h3>Service Advisor</h3>
+          <p>Act as the liaison between clients and service technicians, ensuring quality service delivery.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 2: Accounting / Finance -->
+        <div class="pos-card" data-category="finance">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-calculator"></i></div>
+            <div class="pos-category-tag">Accounting / Finance</div>
+          </div>
+          <h3>Branch Accounting Associate – Reliever</h3>
+          <p>Temporary coverage for branch accounting functions including bookkeeping and financial reporting.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Reliever</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="finance">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div class="pos-category-tag">Accounting / Finance</div>
+          </div>
+          <h3>Branch Accounting Assistant</h3>
+          <p>Assist with branch-level financial transactions, reconciliations, and monthly reporting.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="finance">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-coins"></i></div>
+            <div class="pos-category-tag">Accounting / Finance</div>
+          </div>
+          <h3>Accounting Assistant – CA</h3>
+          <p>Handle current account transactions, journal entries, and maintain accurate financial records.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="finance">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-receipt"></i></div>
+            <div class="pos-category-tag">Accounting / Finance</div>
+          </div>
+          <h3>Accounting Assistant – AP</h3>
+          <p>Process accounts payable transactions, vendor invoices, and ensure timely payment disbursements.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="finance">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-user-tie"></i></div>
+            <div class="pos-category-tag">Accounting / Finance</div>
+          </div>
+          <h3>Accounts Payable Supervisor</h3>
+          <p>Oversee the AP team, manage cash flow, vendor relationships, and financial compliance standards.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-star"></i> Supervisory</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 3: Administrative -->
+        <div class="pos-card" data-category="admin">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-folder-open"></i></div>
+            <div class="pos-category-tag">Administrative</div>
+          </div>
+          <h3>Documentation Assistant</h3>
+          <p>Manage, organize, and maintain company documents and records for compliance and retrieval purposes.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="admin">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-clipboard-check"></i></div>
+            <div class="pos-category-tag">Administrative</div>
+          </div>
+          <h3>Loan Compliance Assistant – Project Based</h3>
+          <p>Ensure loan documentation complies with regulatory requirements and company policies on a project basis.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-project-diagram"></i> Project-Based</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 4: Sales / Marketing -->
+        <div class="pos-card" data-category="sales">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="pos-category-tag">Sales / Marketing</div>
+          </div>
+          <h3>Sales Consultant</h3>
+          <p>Drive revenue growth by identifying client needs and presenting suitable product and service solutions.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-trophy"></i> Commission</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="sales">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-bullhorn"></i></div>
+            <div class="pos-category-tag">Sales / Marketing</div>
+          </div>
+          <h3>Sales Coordinator</h3>
+          <p>Support the sales team with order processing, client communications, and administrative coordination.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 5: Credit / Loan -->
+        <div class="pos-card" data-category="credit">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-hand-holding-usd"></i></div>
+            <div class="pos-category-tag">Credit / Loan Operations</div>
+          </div>
+          <h3>Remedial Associate</h3>
+          <p>Manage delinquent accounts, coordinate remedial actions, and maintain client loan recovery records.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="credit">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-search-dollar"></i></div>
+            <div class="pos-category-tag">Credit / Loan Operations</div>
+          </div>
+          <h3>Credit Verifier</h3>
+          <p>Verify applicant credentials, credit history, and supporting documents for loan processing.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="credit">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-balance-scale"></i></div>
+            <div class="pos-category-tag">Credit / Loan Operations</div>
+          </div>
+          <h3>Evaluator</h3>
+          <p>Assess and evaluate loan applications based on financial data, collateral, and risk parameters.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 6: Warehouse / Logistics -->
+        <div class="pos-card" data-category="warehouse">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-warehouse"></i></div>
+            <div class="pos-category-tag">Warehouse / Logistics</div>
+          </div>
+          <h3>Warehouse Staff</h3>
+          <p>Handle inventory management, receiving, storage, and dispatching of goods in the warehouse.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="pos-card" data-category="warehouse">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-boxes"></i></div>
+            <div class="pos-category-tag">Warehouse / Logistics</div>
+          </div>
+          <h3>Spare Parts Custodian</h3>
+          <p>Maintain accurate inventory of spare parts, process requests, and ensure optimal stock levels.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Category 7: General Support -->
+        <div class="pos-card" data-category="support">
+          <div class="pos-card-header">
+            <div class="pos-icon"><i class="fas fa-hands-helping"></i></div>
+            <div class="pos-category-tag">General Support / Utility</div>
+          </div>
+          <h3>Helper</h3>
+          <p>Provide general support and utility assistance across various departments and operational needs.</p>
+          <div class="pos-tags">
+            <span><i class="fas fa-briefcase"></i> Full-Time</span>
+            <span><i class="fas fa-map-marker-alt"></i> On-Site</span>
+          </div>
+          <a href="#apply" class="pos-apply-btn">Apply <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIRTUAL JOB FAIR BANNER ===== -->
+  <section class="jobfair" id="jobfair">
+    <div class="jobfair-bg"></div>
+    <div class="container">
+      <div class="jobfair-content">
+        <div class="jobfair-left">
+          <div class="jf-badge"><i class="fas fa-calendar-star"></i> UPCOMING EVENT</div>
+          <h2>Virtual Job Fair</h2>
+          <p>Join us for our upcoming Virtual Job Fair and take the first step toward your new career. Meet our recruiters live, submit your applications, and get immediate feedback.</p>
+          <div class="jf-details">
+            <div class="jf-detail">
+              <i class="fas fa-calendar-alt"></i>
+              <div>
+                <strong>March 18, 2026 (Wednesday)</strong>
+                <span>Save the date!</span>
+              </div>
+            </div>
+            <div class="jf-detail">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>8:00 AM – 4:00 PM</strong>
+                <span>Philippine Standard Time</span>
+              </div>
+            </div>
+            <div class="jf-detail">
+              <i class="fab fa-microsoft"></i>
+              <div>
+                <strong>Microsoft Teams</strong>
+                <span>Virtual event via MS Teams</span>
+              </div>
+            </div>
+          </div>
+          <a href="#apply" class="btn btn-white">Register Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="jobfair-right">
+          <div class="jf-countdown" id="countdown">
+            <div class="countdown-title">Event Starts In</div>
+            <div class="countdown-timer">
+              <div class="countdown-unit">
+                <span id="cd-days">00</span>
+                <label>Days</label>
+              </div>
+              <span class="cd-colon">:</span>
+              <div class="countdown-unit">
+                <span id="cd-hours">00</span>
+                <label>Hours</label>
+              </div>
+              <span class="cd-colon">:</span>
+              <div class="countdown-unit">
+                <span id="cd-mins">00</span>
+                <label>Minutes</label>
+              </div>
+              <span class="cd-colon">:</span>
+              <div class="countdown-unit">
+                <span id="cd-secs">00</span>
+                <label>Seconds</label>
+              </div>
+            </div>
+          </div>
+          <div class="jf-positions-preview">
+            <div class="jfp-title">Positions Available at the Fair</div>
+            <div class="jfp-list">
+              <span>Service Assistant</span>
+              <span>Branch Accounting Associate</span>
+              <span>Sales Consultant</span>
+              <span>Credit Verifier</span>
+              <span>Warehouse Staff</span>
+              <span>Documentation Assistant</span>
+              <span>+ More Roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APPLY NOW ===== -->
+  <section class="apply" id="apply">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">GET STARTED</div>
+        <h2 class="section-title">Apply Now</h2>
+        <p class="section-desc">Fill out the form below and our recruitment team will get back to you as soon as possible.</p>
+      </div>
+      <div class="apply-grid">
+        <div class="apply-form-wrap">
+          <form class="apply-form" id="applyForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Juan" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Dela Cruz" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="juan@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Contact Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="09XX-XXX-XXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="position">Position Applying For *</label>
+              <select id="position" name="position" required>
+                <option value="" disabled selected>Select a position...</option>
+                <optgroup label="Service / Technical">
+                  <option>Service Assistant</option>
+                  <option>Service Advisor</option>
+                </optgroup>
+                <optgroup label="Accounting / Finance">
+                  <option>Branch Accounting Associate – Reliever</option>
+                  <option>Branch Accounting Assistant</option>
+                  <option>Accounting Assistant – CA</option>
+                  <option>Accounting Assistant – AP</option>
+                  <option>Accounts Payable Supervisor</option>
+                </optgroup>
+                <optgroup label="Administrative / Documentation">
+                  <option>Documentation Assistant</option>
+                  <option>Loan Compliance Assistant – Project Based</option>
+                </optgroup>
+                <optgroup label="Sales / Marketing">
+                  <option>Sales Consultant</option>
+                  <option>Sales Coordinator</option>
+                </optgroup>
+                <optgroup label="Credit / Loan Operations">
+                  <option>Remedial Associate</option>
+                  <option>Credit Verifier</option>
+                  <option>Evaluator</option>
+                </optgroup>
+                <optgroup label="Warehouse / Logistics">
+                  <option>Warehouse Staff</option>
+                  <option>Spare Parts Custodian</option>
+                </optgroup>
+                <optgroup label="General Support / Utility">
+                  <option>Helper</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Cover Letter / Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about yourself and why you're a great fit..."></textarea>
+            </div>
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" required />
+                I agree to the <a href="#">Privacy Policy</a> and consent to the processing of my personal data.
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Submit Application
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Application Submitted!</h3>
+            <p>Thank you for applying. Our recruitment team will contact you within 2–3 business days.</p>
+          </div>
+        </div>
+        <div class="apply-info">
+          <div class="apply-info-card">
+            <h3><i class="fas fa-envelope"></i> Email Us</h3>
+            <a href="mailto:recruitment4.topsearch@gmail.com">recruitment4.topsearch@gmail.com</a>
+            <a href="mailto:recruitment3.topsearch@gmail.com">recruitment3.topsearch@gmail.com</a>
+          </div>
+          <div class="apply-info-card">
+            <h3><i class="fas fa-phone"></i> Call Us</h3>
+            <a href="tel:+639998285496">0998-286-5496</a>
+            <a href="tel:+639615435796">0961-543-5796</a>
+            <a href="tel:+639150456089">0915-045-6089</a>
+          </div>
+          <div class="apply-info-card">
+            <h3><i class="fab fa-facebook"></i> Facebook</h3>
+            <a href="https://www.facebook.com" target="_blank">Topsearch Manpower Provider Corp.</a>
+          </div>
+          <div class="apply-info-card apply-tips">
+            <h3><i class="fas fa-lightbulb"></i> Application Tips</h3>
+            <ul>
+              <li><i class="fas fa-check"></i> Prepare an updated resume</li>
+              <li><i class="fas fa-check"></i> Include a valid government ID</li>
+              <li><i class="fas fa-check"></i> Highlight relevant experience</li>
+              <li><i class="fas fa-check"></i> Be ready for a virtual interview</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">REACH OUT</div>
+        <h2 class="section-title">Contact Us</h2>
+      </div>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <h4>Email</h4>
+          <p>recruitment4.topsearch@gmail.com</p>
+          <p>recruitment3.topsearch@gmail.com</p>
+        </div>
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h4>Phone / Mobile</h4>
+          <p>0998-286-5496</p>
+          <p>0961-543-5796</p>
+          <p>0915-045-6089</p>
+        </div>
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fab fa-facebook-f"></i></div>
+          <h4>Social Media</h4>
+          <p>Topsearch Manpower Provider Corp.</p>
+          <a href="https://www.facebook.com" target="_blank" class="cc-link">Visit Page <i class="fas fa-external-link-alt"></i></a>
+        </div>
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-calendar-check"></i></div>
+          <h4>Job Fair</h4>
+          <p>March 18, 2026</p>
+          <p>8:00 AM – 4:00 PM</p>
+          <a href="#apply" class="cc-link">Register Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon logo-icon-sm">
+              <span class="logo-top">TOP</span>
+              <span class="logo-arrow"><i class="fas fa-arrow-up"></i></span>
+              <span class="logo-search">SEARCH</span>
+            </div>
+            <div class="logo-sub-sm">MANPOWER PROVIDER CORP.</div>
+          </div>
+          <p>Connecting talent with opportunity. Your trusted manpower partner across the Philippines.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="mailto:recruitment4.topsearch@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+639998285496" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#positions">Job Positions</a></li>
+            <li><a href="#jobfair">Virtual Job Fair</a></li>
+            <li><a href="#apply">Apply Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Job Categories</h4>
+          <ul>
+            <li><a href="#positions">Service / Technical</a></li>
+            <li><a href="#positions">Accounting / Finance</a></li>
+            <li><a href="#positions">Administrative</a></li>
+            <li><a href="#positions">Sales / Marketing</a></li>
+            <li><a href="#positions">Credit / Loan Ops</a></li>
+            <li><a href="#positions">Warehouse / Logistics</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-envelope"></i> recruitment4.topsearch@gmail.com</p>
+          <p><i class="fas fa-envelope"></i> recruitment3.topsearch@gmail.com</p>
+          <p><i class="fas fa-phone"></i> 0998-286-5496</p>
+          <p><i class="fas fa-phone"></i> 0961-543-5796</p>
+          <p><i class="fas fa-phone"></i> 0915-045-6089</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TopSearch Manpower Provider Corp. All Rights Reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#e74c3c"></i> for TopSearch</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
